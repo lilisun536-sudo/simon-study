@@ -1,12 +1,12 @@
 {
  "v": 2,
- "ts": "2027-01-01T08:43:26.658Z",
- "from": "study",
+ "ts": "2027-01-01T08:45:17.589Z",
+ "from": "math",
  "keys": {
   "simon_summer_v1": {
    "meta": {
     "created": "2026-07-05",
-    "view": "psy",
+    "view": "econ",
     "opened": 28,
     "rate": "1"
    },
@@ -540,7 +540,7 @@
   "simon_school_math_v1": {
    "meta": {
     "created": "2026-07-05",
-    "opened": 55,
+    "opened": 56,
     "tab": 3
    },
    "it": {

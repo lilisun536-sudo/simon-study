@@ -1,13 +1,13 @@
 {
  "v": 2,
- "ts": "2027-01-01T08:43:16.662Z",
- "from": "hub",
+ "ts": "2027-01-01T08:43:26.658Z",
+ "from": "study",
  "keys": {
   "simon_summer_v1": {
    "meta": {
     "created": "2026-07-05",
-    "view": "dash",
-    "opened": 27,
+    "view": "psy",
+    "opened": 28,
     "rate": "1"
    },
    "activity": {
@@ -23,7 +23,8 @@
     "2026-07-18": true,
     "2026-07-22": true,
     "2026-07-24": true,
-    "2026-07-31": true
+    "2026-07-31": true,
+    "2027-01-01": true
    },
    "answers": {
     "ecu_u0l0_q0": {
@@ -1677,7 +1678,7 @@
  "summerSummary": {
   "covered": 115,
   "total": 202,
-  "last": "2026-07-31"
+  "last": "2027-01-01"
  },
  "chineseSummary": {
   "pct": 25,

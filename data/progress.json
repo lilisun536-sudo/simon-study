@@ -1,7 +1,7 @@
 {
  "v": 2,
- "ts": "2026-09-25T09:43:54.542Z",
- "from": "chinese",
+ "ts": "2027-01-01T08:43:16.662Z",
+ "from": "hub",
  "keys": {
   "simon_summer_v1": {
    "meta": {
@@ -1414,7 +1414,7 @@
   "simon_chinese_v1": {
    "meta": {
     "created": "2026-07-08",
-    "opened": 7,
+    "opened": 8,
     "lastLevel": "d6",
     "doneLevels": 5,
     "pct": 25
@@ -1426,7 +1426,8 @@
     "2026-08-16": true,
     "2026-08-17": true,
     "2026-08-27": true,
-    "2026-09-25": true
+    "2026-09-25": true,
+    "2026-09-28": true
    },
    "q": {
     "__lvdone_d1": {
